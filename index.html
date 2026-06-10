@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Pollos El Pueblo & Hamburguesas Schaggys - El mejor pollo frito y hamburguesas de Costa Rica. Pedí por WhatsApp al 7267-3240"/>
+<meta name="keywords" content="pollo frito costa rica, hamburguesas, alitas, combos familiares, schaggys"/>
+<meta property="og:title" content="Pollos El Pueblo & Schaggys"/>
+<meta property="og:description" content="El sabor que te conquista. Pollo frito, hamburguesas, alitas y más."/>
+<title>Pollos El Pueblo & Hamburguesas Schaggys</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <span class="nav-ico">🍗</span>
+      <div>
+        <div class="nav-brand">POLLOS EL PUEBLO</div>
+        <div class="nav-sub">& Hamburguesas Schaggys</div>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="https://wa.me/50672673240?text=Hola!%20Quiero%20hacer%20un%20pedido" target="_blank" class="nav-wa">📲 Pedir ya</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#inicio" onclick="toggleMenu()">Inicio</a>
+    <a href="#menu" onclick="toggleMenu()">Menú</a>
+    <a href="#nosotros" onclick="toggleMenu()">Nosotros</a>
+    <a href="#contacto" onclick="toggleMenu()">Contacto</a>
+    <a href="https://wa.me/50672673240?text=Hola!%20Quiero%20hacer%20un%20pedido" target="_blank" class="mobile-wa">📲 Pedir por WhatsApp</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🔥 Servicio Express Disponible</div>
+    <h1 class="hero-title">POLLOS EL<br/><span>PUEBLO</span></h1>
+    <p class="hero-sub">& Hamburguesas Schaggys · Costa Rica</p>
+    <p class="hero-desc">Pollo frito crujiente, hamburguesas jugosas, alitas explosivas y combos para toda la familia. ¡El sabor que te conquista!</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-primary">🍽️ Ver Menú Completo</a>
+      <a href="https://wa.me/50672673240?text=Hola!%20Quiero%20hacer%20un%20pedido" target="_blank" class="btn-wa">📲 Pedir por WhatsApp</a>
+    </div>
+    <div class="hero-chips">
+      <span>🍗 Pollo Frito</span>
+      <span>🍔 Hamburguesas</span>
+      <span>🔥 Alitas</span>
+      <span>🎉 Combos Familiares</span>
+    </div>
+  </div>
+  <div class="hero-scroll">↓ VER MENÚ</div>
+</section>
+
+<!-- INFO STRIP -->
+<div class="info-strip">
+  <div class="iitem"><span>📞</span> 7267-3240</div>
+  <div class="iitem"><span>🚀</span> Servicio Express</div>
+  <div class="iitem"><span>📍</span> Costa Rica</div>
+  <div class="iitem"><span>🕐</span> Todos los días</div>
+  <div class="iitem"><span>💬</span> Pedidos por WhatsApp</div>
+</div>
+
+<!-- MENÚ -->
+<section class="menu-sec" id="menu">
+  <div class="sec-hdr">
+    <h2>🍽️ NUESTRO MENÚ</h2>
+    <p>Todos los precios en colones costarricenses ¢ · Tocá cualquier producto para pedirlo</p>
+  </div>
+  <div class="tabs" id="tabs"></div>
+  <div id="menuContainer"></div>
+</section>
+
+<!-- CARRITO FLOTANTE -->
+<div class="float-cart" id="floatCart">
+  <button class="clear-cart" onclick="limpiarCarrito()">🗑️ Limpiar</button>
+  <button class="cart-pill" onclick="enviarPedido()">
+    🛒 Enviar pedido <span class="cbadge" id="cbadge">0</span>
+  </button>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- NOSOTROS -->
+<section class="why-sec" id="nosotros">
+  <div class="sec-hdr">
+    <h2>⭐ ¿POR QUÉ ELEGIRNOS?</h2>
+    <p>Años de sabor y tradición en Costa Rica</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card"><div class="wico">🔥</div><h3>Siempre Fresco</h3><p>Todo preparado al momento con ingredientes frescos y de calidad</p></div>
+    <div class="why-card"><div class="wico">🚀</div><h3>Servicio Express</h3><p>Atendemos rápido para que no esperes demasiado tu pedido</p></div>
+    <div class="why-card"><div class="wico">💰</div><h3>Precios Accesibles</h3><p>La mejor comida al mejor precio para toda la familia</p></div>
+    <div class="why-card"><div class="wico">😋</div><h3>Sabor Único</h3><p>Recetas propias con sazón especial que nos hace diferentes</p></div>
+    <div class="why-card"><div class="wico">📲</div><h3>Pedido Fácil</h3><p>Pedí directo por WhatsApp sin complicaciones</p></div>
+    <div class="why-card"><div class="wico">👨‍👩‍👧‍👦</div><h3>Para Toda la Familia</h3><p>Combos familiares para que todos queden satisfechos</p></div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contact-sec" id="contacto">
+  <div class="sec-hdr">
+    <h2>📞 CONTÁCTENOS</h2>
+    <p>Hacé tu pedido o consultanos lo que necesitás</p>
+  </div>
+  <div class="contact-wrap">
+    <div class="cinfo">
+      <h3>📍 INFORMACIÓN</h3>
+      <div class="citem"><div class="cico">📞</div><div><div class="clbl">WhatsApp / Teléfono</div><div class="cval"><a href="tel:+50672673240">7267-3240</a></div></div></div>
+      <div class="citem"><div class="cico">🚀</div><div><div class="clbl">Servicio</div><div class="cval">Express disponible</div></div></div>
+      <div class="citem"><div class="cico">📍</div><div><div class="clbl">Ubicación</div><div class="cval">Costa Rica</div></div></div>
+      <div class="citem"><div class="cico">🕐</div><div><div class="clbl">Horario</div><div class="cval">Todos los días</div></div></div>
+      <div class="citem"><div class="cico">💬</div><div><div class="clbl">Pedidos</div><div class="cval">Por WhatsApp al instante</div></div></div>
+      <a href="https://wa.me/50672673240" target="_blank" class="btn-wa-big">📲 Abrir WhatsApp</a>
+      <a href="tel:+50672673240" class="btn-call">📞 Llamar ahora</a>
+    </div>
+    <div class="cform">
+      <h3>📝 HACÉ TU PEDIDO</h3>
+      <input type="text" placeholder="Tu nombre completo" id="cname"/>
+      <input type="tel" placeholder="Tu número de teléfono" id="ctel"/>
+      <input type="text" placeholder="Tu dirección o zona" id="cdir"/>
+      <textarea placeholder="Escribí tu pedido aquí..." id="cmsg"></textarea>
+      <button class="send-btn" onclick="sendWA()">📲 Enviar pedido por WhatsApp</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>🍗 POLLOS EL PUEBLO</h4>
+      <p>& Hamburguesas Schaggys</p>
+      <p>Su mayor aliado en sabor</p>
+      <p>Costa Rica 🇨🇷</p>
+    </div>
+    <div class="footer-col">
+      <h4>📋 MENÚ</h4>
+      <a href="#menu">🍗 Pollo Frito</a>
+      <a href="#menu">🍔 Hamburguesas</a>
+      <a href="#menu">🔥 Alitas</a>
+      <a href="#menu">🎉 Combos Familiares</a>
+    </div>
+    <div class="footer-col">
+      <h4>📞 CONTACTO</h4>
+      <p>📱 7267-3240</p>
+      <p>🚀 Servicio Express</p>
+      <p>🕐 Todos los días</p>
+      <p>📍 Costa Rica</p>
+    </div>
+  </div>
+  <a href="https://wa.me/50672673240?text=Hola!%20Quiero%20hacer%20un%20pedido" target="_blank" class="footer-wa">📲 Pedir ahora · 7267-3240</a>
+  <div class="footer-copy">&copy; 2026 <span>Pollos El Pueblo & Hamburguesas Schaggys</span> · Todos los derechos reservados</div>
+</footer>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
